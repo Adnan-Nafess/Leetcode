@@ -1,7 +1,7 @@
 const mongoose = require("mongoose");
 
-async function main() {
+async function db() {
   await mongoose.connect(process.env.URL);
 }
 
-module.exports = main;
+module.exports = db;
